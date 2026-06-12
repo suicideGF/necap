@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="description" content="NECaptcha Token Farming System">
+    <title>NECaptcha Token Farmer Pro</title>
+    <link rel="preconnect" href="https://cstaticdun.126.net">
+    <link rel="dns-prefetch" href="https://cstaticdun.126.net">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <h1>🔐 NECaptcha Token Farmer</h1>
+            <div class="server-info">
+                <label>Server:</label>
+                <span id="serverName" class="server-name">default</span>
+                <button id="changeServerBtn" class="btn-icon" title="Change Server">✏️</button>
+            </div>
+            <button id="themeToggle" class="btn-icon" aria-label="Toggle Theme">🌓</button>
+        </header>
+
+        <div class="stats-bar" id="statsBar">
+            <div class="stat">
+                <span class="stat-label">Tokens Generated:</span>
+                <span id="tokenCount" class="stat-value">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Active Captchas:</span>
+                <span id="activeCaptchas" class="stat-value">3</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Success Rate:</span>
+                <span id="successRate" class="stat-value">100%</span>
+            </div>
+        </div>
+
+        <div class="captcha-grid" id="captchaGrid"></div>
+
+        <div class="console-container">
+            <div class="console-header">
+                <span>📋 Activity Log</span>
+                <div class="console-actions">
+                    <button id="clearConsoleBtn" class="btn-small">Clear</button>
+                    <button id="exportLogsBtn" class="btn-small">Export</button>
+                </div>
+            </div>
+            <div id="console" class="console"></div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-info">
+                <span>⚡ Tokens auto-sent to backend</span>
+                <span class="separator">|</span>
+                <span>📋 Auto-copied to clipboard</span>
+                <span class="separator">|</span>
+                <span>🔄 Auto-resets after each solve</span>
+            </div>
+            <div class="footer-stats">
+                <span>Uptime: <span id="uptime">0s</span></span>
+                <button id="resetStatsBtn" class="btn-small">Reset Stats</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cstaticdun.126.net/load.min.js"></script>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
